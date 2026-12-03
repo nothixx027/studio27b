@@ -1,10 +1,10 @@
-﻿# Studio 27B website
+# Studio 27B website
 
 Static site: open index.html, or host on GitHub Pages.
 
 ## Host on GitHub Pages
 1. Create a new repository on GitHub (for example `studio27b`).
-2. Upload everything in this folder to the repository root (index.html must be at the top level).
+2. Upload every file in this folder to the repository root. All files sit at the top level, no folders.
 3. Go to Settings > Pages. Under "Build and deployment", choose "Deploy from a branch", branch `main`, folder `/ (root)`, and save.
 4. Your site appears at https://<your-username>.github.io/<repo-name>/ in a minute or two.
 
@@ -16,9 +16,9 @@ Static site: open index.html, or host on GitHub Pages.
 3. Once DNS updates, tick "Enforce HTTPS".
 
 ## Editing content
-- Projects and news: js/data.js
-- Styles: css/site.css
-- Effects and shared header/footer: js/site.js
-- Images: img/ (replace the placeholder Unsplash photos with your own, keeping the file names or updating js/data.js)
+- Projects and news: data.js
+- Styles: site.css
+- Effects and shared header/footer: site.js
+- Images: 01.jpg to 12.jpg (replace the placeholder Unsplash photos with your own, keeping the file names or updating data.js)
 
 The contact form does not send email yet. To make it work, connect it to a form service such as Formspree or Netlify Forms.

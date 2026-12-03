@@ -173,7 +173,7 @@ if(fine&&!rm){
 /* ---------- image trail ---------- */
 const trail=$('[data-trail]');
 if(trail){
-  const srcs=['img/01.jpg','img/05.jpg','img/02.jpg','img/07.jpg','img/03.jpg','img/12.jpg','img/06.jpg','img/04.jpg','img/10.jpg','img/08.jpg'];
+  const srcs=['01.jpg','05.jpg','02.jpg','07.jpg','03.jpg','12.jpg','06.jpg','04.jpg','10.jpg','08.jpg'];
   srcs.forEach(s=>{const i=new Image();i.src=s});
   let n=0,lx=null,ly=null,cleared=false;
   const spawn=(x,y)=>{
